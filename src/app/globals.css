@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+:root,
+.dark {
+  color-scheme: dark;
+  --bg-canvas: #090c10;
+  --bg-surface: #11161e;
+  --bg-elevated: #18202c;
+  --bg-input: #0e131b;
+  --text-primary: #ffffff;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --border-subtle: #243042;
+  --border-strong: #334155;
+  --accent-primary: #a3e635;
+  --accent-primary-fg: #090d16;
+  --accent-secondary: #38bdf8;
+  --accent-amber: #fbbf24;
+  --accent-rose: #fb7185;
+  --chart-grid: #243042;
+  --chart-axis: #94a3b8;
+}
+
+.light {
+  color-scheme: light;
+  --bg-canvas: #f1f5f9;
+  --bg-surface: #ffffff;
+  --bg-elevated: #e8eef5;
+  --bg-input: #ffffff;
+  --text-primary: #090d16;
+  --text-secondary: #1e293b;
+  --text-muted: #475569;
+  --border-subtle: #cbd5e1;
+  --border-strong: #94a3b8;
+  --accent-primary: #15803d;
+  --accent-primary-fg: #ffffff;
+  --accent-secondary: #0369a1;
+  --accent-amber: #b45309;
+  --accent-rose: #be123c;
+  --chart-grid: #cbd5e1;
+  --chart-axis: #334155;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-feature-settings: "tnum" on, "lnum" on;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.bg-canvas {
+  background-color: var(--bg-canvas);
+}
+
+.bg-surface {
+  background-color: var(--bg-surface);
+}
+
+.bg-elevated {
+  background-color: var(--bg-elevated);
+}
+
+.bg-input {
+  background-color: var(--bg-input);
+}
+
+.text-primary {
+  color: var(--text-primary);
+}
+
+.text-secondary {
+  color: var(--text-secondary);
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+.border-subtle {
+  border-color: var(--border-subtle);
+}
+
+.border-strong {
+  border-color: var(--border-strong);
+}
+
+.accent-btn {
+  background-color: var(--accent-primary);
+  color: var(--accent-primary-fg);
+}
+
+.accent-text {
+  color: var(--accent-primary);
+}
+
+.secondary-text {
+  color: var(--accent-secondary);
+}
+
+.touch-target {
+  min-height: 44px;
+}
+
+input,
+select,
+textarea {
+  background-color: var(--bg-input);
+  color: var(--text-primary);
+  border-color: var(--border-strong);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--accent-secondary);
+  outline-offset: 1px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 9999px;
+}
